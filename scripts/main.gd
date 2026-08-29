@@ -11,6 +11,12 @@ var rules_dragging := false
 var rules_drag_offset := Vector2.ZERO
 
 func _ready() -> void:
+	var japanese_font: Font = load("res://assets/fonts/NotoSansJP-Regular.ttf")
+	if japanese_font != null:
+		var ui_theme := Theme.new()
+		ui_theme.default_font = japanese_font
+		ui_theme.default_font_size = 16
+		theme = ui_theme
 	_build_ui()
 	GameState.state_changed.connect(_on_state_changed)
 	GameState.game_cleared.connect(show_clear)
