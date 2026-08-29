@@ -3,6 +3,7 @@ extends ItemList
 var item_ids: Array[String] = []
 var host: Control
 var fallback_parent := "recycle_bin"
+var icon_provider: Control
 
 func _get_drag_data(position: Vector2) -> Variant:
 	var index := get_item_at_position(position, true)

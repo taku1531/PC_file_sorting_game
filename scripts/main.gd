@@ -54,7 +54,7 @@ func refresh() -> void:
 	if not is_instance_valid(desktop_icons): return
 	for child in desktop_icons.get_children(): child.queue_free()
 	var bin := preload("res://scripts/recycle_bin.gd").new()
-	bin.text = "🗑️\nごみ箱"
+	bin.text = "ごみ箱"
 	bin.custom_minimum_size = Vector2(130, 82)
 	bin.position = Vector2(28, 88)
 	bin.pressed.connect(func(): open_folder_window("recycle_bin"))

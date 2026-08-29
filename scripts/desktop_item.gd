@@ -8,7 +8,8 @@ func setup(data: Dictionary, owner_control: Control) -> void:
 	host = owner_control
 	custom_minimum_size = Vector2(140, 86)
 	size = custom_minimum_size
-	text = ("📁" if item.type == "folder" else host.icon_for(item.extension)) + "\n" + item.name
+	icon = load("res://assets/icons/folder.svg") if item.type == "folder" else load("res://assets/icons/file.svg")
+	text = item.name
 	tooltip_text = _tooltip()
 	mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
 

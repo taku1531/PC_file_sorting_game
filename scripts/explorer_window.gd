@@ -66,6 +66,7 @@ func setup(location: String, owner_control: Control) -> void:
 	list = preload("res://scripts/file_list.gd").new()
 	list.host = host
 	list.fallback_parent = location_id
+	list.icon_provider = host
 	list.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	list.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	list.custom_minimum_size = Vector2(650, 300)
@@ -112,9 +113,9 @@ func _populate_items(items: Array, generation: int) -> void:
 	for index in items.size():
 		if generation != populate_generation: return
 		var data: Dictionary = items[index]
-		var icon: String = "📁" if data.type == "folder" else host.icon_for(data.extension)
 		var size_text: String = host.folder_capacity_text(data) if data.type == "folder" else host.format_size(data.size_kb)
-		list.add_item("%s  %-32s  %-20s  %s" % [icon, data.name, data.display_type, size_text])
+		var icon: Texture2D = load("res://assets/icons/folder.svg") if data.type == "folder" else load("res://assets/icons/file.svg")
+		list.add_item("%-32s  %-20s  %s" % [data.name, data.display_type, size_text], icon)
 		list.item_ids.append(data.id)
 		if index % 32 == 31:
 			await get_tree().process_frame
