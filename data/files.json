@@ -1,0 +1,1661 @@
+{
+  "version": 1,
+  "objects": [
+    {
+      "id": "parent_001",
+      "type": "folder",
+      "level": "parent",
+      "name": "画像",
+      "correct_parent": "desktop",
+      "display_type": "???? ?????",
+      "original_size_kb": 98000
+    },
+    {
+      "id": "parent_002",
+      "type": "folder",
+      "level": "parent",
+      "name": "動画",
+      "correct_parent": "desktop",
+      "display_type": "???? ?????",
+      "original_size_kb": 9984000
+    },
+    {
+      "id": "parent_003",
+      "type": "folder",
+      "level": "parent",
+      "name": "ドキュメント",
+      "correct_parent": "desktop",
+      "display_type": "???? ?????",
+      "original_size_kb": 78000
+    },
+    {
+      "id": "parent_004",
+      "type": "folder",
+      "level": "parent",
+      "name": "音楽",
+      "correct_parent": "desktop",
+      "display_type": "???? ?????",
+      "original_size_kb": 869376
+    },
+    {
+      "id": "parent_005",
+      "type": "folder",
+      "level": "parent",
+      "name": "アプリ",
+      "correct_parent": "desktop",
+      "display_type": "???? ?????",
+      "original_size_kb": 4973160
+    },
+    {
+      "id": "child_001",
+      "type": "folder",
+      "level": "child",
+      "name": "仕事用極秘ファイル",
+      "correct_parent": "parent_001",
+      "display_type": "???? ?????",
+      "original_size_kb": 19000
+    },
+    {
+      "id": "child_002",
+      "type": "folder",
+      "level": "child",
+      "name": "北海道旅行_202408",
+      "correct_parent": "parent_001",
+      "display_type": "???? ?????",
+      "original_size_kb": 19000
+    },
+    {
+      "id": "child_003",
+      "type": "folder",
+      "level": "child",
+      "name": "沖縄水族館_202207",
+      "correct_parent": "parent_001",
+      "display_type": "???? ?????",
+      "original_size_kb": 20500
+    },
+    {
+      "id": "child_004",
+      "type": "folder",
+      "level": "child",
+      "name": "猫",
+      "correct_parent": "parent_001",
+      "display_type": "???? ?????",
+      "original_size_kb": 15500
+    },
+    {
+      "id": "child_005",
+      "type": "folder",
+      "level": "child",
+      "name": "お絵かき",
+      "correct_parent": "parent_001",
+      "display_type": "???? ?????",
+      "original_size_kb": 24000
+    },
+    {
+      "id": "child_006",
+      "type": "folder",
+      "level": "child",
+      "name": "ゲーム録画",
+      "correct_parent": "parent_002",
+      "display_type": "???? ?????",
+      "original_size_kb": 3481600
+    },
+    {
+      "id": "child_007",
+      "type": "folder",
+      "level": "child",
+      "name": "ショートムービー",
+      "correct_parent": "parent_002",
+      "display_type": "???? ?????",
+      "original_size_kb": 1280000
+    },
+    {
+      "id": "child_008",
+      "type": "folder",
+      "level": "child",
+      "name": "ペット動画",
+      "correct_parent": "parent_002",
+      "display_type": "???? ?????",
+      "original_size_kb": 2355200
+    },
+    {
+      "id": "child_009",
+      "type": "folder",
+      "level": "child",
+      "name": "料理動画",
+      "correct_parent": "parent_002",
+      "display_type": "???? ?????",
+      "original_size_kb": 2867200
+    },
+    {
+      "id": "child_010",
+      "type": "folder",
+      "level": "child",
+      "name": "説明書",
+      "correct_parent": "parent_003",
+      "display_type": "???? ?????",
+      "original_size_kb": 54000
+    },
+    {
+      "id": "child_011",
+      "type": "folder",
+      "level": "child",
+      "name": "仕事用メモ",
+      "correct_parent": "parent_003",
+      "display_type": "???? ?????",
+      "original_size_kb": 1000
+    },
+    {
+      "id": "child_012",
+      "type": "folder",
+      "level": "child",
+      "name": "市役所",
+      "correct_parent": "parent_003",
+      "display_type": "???? ?????",
+      "original_size_kb": 23000
+    },
+    {
+      "id": "child_013",
+      "type": "folder",
+      "level": "child",
+      "name": "ゲームBGM",
+      "correct_parent": "parent_004",
+      "display_type": "???? ?????",
+      "original_size_kb": 126976
+    },
+    {
+      "id": "child_014",
+      "type": "folder",
+      "level": "child",
+      "name": "ヒーリングミュージック",
+      "correct_parent": "parent_004",
+      "display_type": "???? ?????",
+      "original_size_kb": 158720
+    },
+    {
+      "id": "child_015",
+      "type": "folder",
+      "level": "child",
+      "name": "録音",
+      "correct_parent": "parent_004",
+      "display_type": "???? ?????",
+      "original_size_kb": 286720
+    },
+    {
+      "id": "child_016",
+      "type": "folder",
+      "level": "child",
+      "name": "自作曲",
+      "correct_parent": "parent_004",
+      "display_type": "???? ?????",
+      "original_size_kb": 296960
+    },
+    {
+      "id": "child_017",
+      "type": "folder",
+      "level": "child",
+      "name": "ゲーム",
+      "correct_parent": "parent_005",
+      "display_type": "???? ?????",
+      "original_size_kb": 3788800
+    },
+    {
+      "id": "child_018",
+      "type": "folder",
+      "level": "child",
+      "name": "ツール",
+      "correct_parent": "parent_005",
+      "display_type": "???? ?????",
+      "original_size_kb": 1167360
+    },
+    {
+      "id": "child_019",
+      "type": "folder",
+      "level": "child",
+      "name": "電子書籍",
+      "correct_parent": "parent_005",
+      "display_type": "???? ?????",
+      "original_size_kb": 17000
+    },
+    {
+      "id": "file_000",
+      "type": "file",
+      "level": "file",
+      "name": "セクシータヌ子ちゃん.jpg",
+      "correct_parent": "child_001",
+      "display_type": "JPEG??",
+      "size_kb": 3500,
+      "extension": ".jpg"
+    },
+    {
+      "id": "file_001",
+      "type": "file",
+      "level": "file",
+      "name": "制服コスプレ.jpg",
+      "correct_parent": "child_001",
+      "display_type": "JPEG??",
+      "size_kb": 3000,
+      "extension": ".jpg"
+    },
+    {
+      "id": "file_002",
+      "type": "file",
+      "level": "file",
+      "name": "バニーガール_02.jpg",
+      "correct_parent": "child_001",
+      "display_type": "JPEG??",
+      "size_kb": 3000,
+      "extension": ".jpg"
+    },
+    {
+      "id": "file_003",
+      "type": "file",
+      "level": "file",
+      "name": "水着グラビア.jpg",
+      "correct_parent": "child_001",
+      "display_type": "JPEG??",
+      "size_kb": 3500,
+      "extension": ".jpg"
+    },
+    {
+      "id": "file_004",
+      "type": "file",
+      "level": "file",
+      "name": "セクシーお姉さん.png",
+      "correct_parent": "child_001",
+      "display_type": "PNG??",
+      "size_kb": 3500,
+      "extension": ".png"
+    },
+    {
+      "id": "file_005",
+      "type": "file",
+      "level": "file",
+      "name": "参考資料_最終版.png",
+      "correct_parent": "child_001",
+      "display_type": "PNG??",
+      "size_kb": 2500,
+      "extension": ".png"
+    },
+    {
+      "id": "file_006",
+      "type": "file",
+      "level": "file",
+      "name": "富良野カレー.jpg",
+      "correct_parent": "child_002",
+      "display_type": "JPEG??",
+      "size_kb": 3000,
+      "extension": ".jpg"
+    },
+    {
+      "id": "file_007",
+      "type": "file",
+      "level": "file",
+      "name": "ラベンダー畑.jpg",
+      "correct_parent": "child_002",
+      "display_type": "JPEG??",
+      "size_kb": 3000,
+      "extension": ".jpg"
+    },
+    {
+      "id": "file_008",
+      "type": "file",
+      "level": "file",
+      "name": "美瑛の丘.jpg",
+      "correct_parent": "child_002",
+      "display_type": "JPEG??",
+      "size_kb": 3000,
+      "extension": ".jpg"
+    },
+    {
+      "id": "file_009",
+      "type": "file",
+      "level": "file",
+      "name": "旭山動物園.jpg",
+      "correct_parent": "child_002",
+      "display_type": "JPEG??",
+      "size_kb": 4000,
+      "extension": ".jpg"
+    },
+    {
+      "id": "file_010",
+      "type": "file",
+      "level": "file",
+      "name": "小樽運河.jpg",
+      "correct_parent": "child_002",
+      "display_type": "JPEG??",
+      "size_kb": 3000,
+      "extension": ".jpg"
+    },
+    {
+      "id": "file_011",
+      "type": "file",
+      "level": "file",
+      "name": "海鮮丼.jpg",
+      "correct_parent": "child_002",
+      "display_type": "JPEG??",
+      "size_kb": 3000,
+      "extension": ".jpg"
+    },
+    {
+      "id": "file_012",
+      "type": "file",
+      "level": "file",
+      "name": "ジンベエザメ.jpg",
+      "correct_parent": "child_003",
+      "display_type": "JPEG??",
+      "size_kb": 3000,
+      "extension": ".jpg"
+    },
+    {
+      "id": "file_013",
+      "type": "file",
+      "level": "file",
+      "name": "マンタ.jpg",
+      "correct_parent": "child_003",
+      "display_type": "JPEG??",
+      "size_kb": 4000,
+      "extension": ".jpg"
+    },
+    {
+      "id": "file_014",
+      "type": "file",
+      "level": "file",
+      "name": "クラゲ水槽.jpg",
+      "correct_parent": "child_003",
+      "display_type": "JPEG??",
+      "size_kb": 3000,
+      "extension": ".jpg"
+    },
+    {
+      "id": "file_015",
+      "type": "file",
+      "level": "file",
+      "name": "チンアナゴ.jpg",
+      "correct_parent": "child_003",
+      "display_type": "JPEG??",
+      "size_kb": 4000,
+      "extension": ".jpg"
+    },
+    {
+      "id": "file_016",
+      "type": "file",
+      "level": "file",
+      "name": "イルカショー.jpg",
+      "correct_parent": "child_003",
+      "display_type": "JPEG??",
+      "size_kb": 3500,
+      "extension": ".jpg"
+    },
+    {
+      "id": "file_017",
+      "type": "file",
+      "level": "file",
+      "name": "水族館入口.jpg",
+      "correct_parent": "child_003",
+      "display_type": "JPEG??",
+      "size_kb": 3000,
+      "extension": ".jpg"
+    },
+    {
+      "id": "file_018",
+      "type": "file",
+      "level": "file",
+      "name": "猫カフェ.jpg",
+      "correct_parent": "child_004",
+      "display_type": "JPEG??",
+      "size_kb": 3000,
+      "extension": ".jpg"
+    },
+    {
+      "id": "file_019",
+      "type": "file",
+      "level": "file",
+      "name": "にゃあーにゃ.jpg",
+      "correct_parent": "child_004",
+      "display_type": "JPEG??",
+      "size_kb": 2500,
+      "extension": ".jpg"
+    },
+    {
+      "id": "file_020",
+      "type": "file",
+      "level": "file",
+      "name": "ユンちゃん.jpg",
+      "correct_parent": "child_004",
+      "display_type": "JPEG??",
+      "size_kb": 3000,
+      "extension": ".jpg"
+    },
+    {
+      "id": "file_021",
+      "type": "file",
+      "level": "file",
+      "name": "箱に入るユンちゃん.jpg",
+      "correct_parent": "child_004",
+      "display_type": "JPEG??",
+      "size_kb": 2000,
+      "extension": ".jpg"
+    },
+    {
+      "id": "file_022",
+      "type": "file",
+      "level": "file",
+      "name": "寝てる猫.jpg",
+      "correct_parent": "child_004",
+      "display_type": "JPEG??",
+      "size_kb": 2000,
+      "extension": ".jpg"
+    },
+    {
+      "id": "file_023",
+      "type": "file",
+      "level": "file",
+      "name": "ユンちゃん_変な顔.png",
+      "correct_parent": "child_004",
+      "display_type": "PNG??",
+      "size_kb": 3000,
+      "extension": ".png"
+    },
+    {
+      "id": "file_024",
+      "type": "file",
+      "level": "file",
+      "name": "ダンシングたぬき.png",
+      "correct_parent": "child_005",
+      "display_type": "PNG??",
+      "size_kb": 3500,
+      "extension": ".png"
+    },
+    {
+      "id": "file_025",
+      "type": "file",
+      "level": "file",
+      "name": "勇者たぬき.png",
+      "correct_parent": "child_005",
+      "display_type": "PNG??",
+      "size_kb": 3500,
+      "extension": ".png"
+    },
+    {
+      "id": "file_026",
+      "type": "file",
+      "level": "file",
+      "name": "魔王城.png",
+      "correct_parent": "child_005",
+      "display_type": "PNG??",
+      "size_kb": 4500,
+      "extension": ".png"
+    },
+    {
+      "id": "file_027",
+      "type": "file",
+      "level": "file",
+      "name": "謎の生き物.png",
+      "correct_parent": "child_005",
+      "display_type": "PNG??",
+      "size_kb": 3500,
+      "extension": ".png"
+    },
+    {
+      "id": "file_028",
+      "type": "file",
+      "level": "file",
+      "name": "アイコン案_2.png",
+      "correct_parent": "child_005",
+      "display_type": "PNG??",
+      "size_kb": 4500,
+      "extension": ".png"
+    },
+    {
+      "id": "file_029",
+      "type": "file",
+      "level": "file",
+      "name": "らくがき_完成.png",
+      "correct_parent": "child_005",
+      "display_type": "PNG??",
+      "size_kb": 4500,
+      "extension": ".png"
+    },
+    {
+      "id": "file_030",
+      "type": "file",
+      "level": "file",
+      "name": "ボス戦_奇跡の勝利.mp4",
+      "correct_parent": "child_006",
+      "display_type": "MP4??",
+      "size_kb": 512000,
+      "extension": ".mp4"
+    },
+    {
+      "id": "file_031",
+      "type": "file",
+      "level": "file",
+      "name": "麻雀_役満.mp4",
+      "correct_parent": "child_006",
+      "display_type": "MP4??",
+      "size_kb": 614400,
+      "extension": ".mp4"
+    },
+    {
+      "id": "file_032",
+      "type": "file",
+      "level": "file",
+      "name": "初見プレイ_01.mp4",
+      "correct_parent": "child_006",
+      "display_type": "MP4??",
+      "size_kb": 614400,
+      "extension": ".mp4"
+    },
+    {
+      "id": "file_033",
+      "type": "file",
+      "level": "file",
+      "name": "珍プレー.mp4",
+      "correct_parent": "child_006",
+      "display_type": "MP4??",
+      "size_kb": 614400,
+      "extension": ".mp4"
+    },
+    {
+      "id": "file_034",
+      "type": "file",
+      "level": "file",
+      "name": "ラスボス戦_take3.mp4",
+      "correct_parent": "child_006",
+      "display_type": "MP4??",
+      "size_kb": 614400,
+      "extension": ".mp4"
+    },
+    {
+      "id": "file_035",
+      "type": "file",
+      "level": "file",
+      "name": "ゲーム録画_20260814.mp4",
+      "correct_parent": "child_006",
+      "display_type": "MP4??",
+      "size_kb": 512000,
+      "extension": ".mp4"
+    },
+    {
+      "id": "file_036",
+      "type": "file",
+      "level": "file",
+      "name": "駅前の鳩.mov",
+      "correct_parent": "child_007",
+      "display_type": "MOV??",
+      "size_kb": 204800,
+      "extension": ".mov"
+    },
+    {
+      "id": "file_037",
+      "type": "file",
+      "level": "file",
+      "name": "信号が変わる瞬間.mov",
+      "correct_parent": "child_007",
+      "display_type": "MOV??",
+      "size_kb": 153600,
+      "extension": ".mov"
+    },
+    {
+      "id": "file_038",
+      "type": "file",
+      "level": "file",
+      "name": "花火_15秒.mov",
+      "correct_parent": "child_007",
+      "display_type": "MOV??",
+      "size_kb": 256000,
+      "extension": ".mov"
+    },
+    {
+      "id": "file_039",
+      "type": "file",
+      "level": "file",
+      "name": "雨の日.mov",
+      "correct_parent": "child_007",
+      "display_type": "MOV??",
+      "size_kb": 204800,
+      "extension": ".mov"
+    },
+    {
+      "id": "file_040",
+      "type": "file",
+      "level": "file",
+      "name": "謎の光.mov",
+      "correct_parent": "child_007",
+      "display_type": "MOV??",
+      "size_kb": 204800,
+      "extension": ".mov"
+    },
+    {
+      "id": "file_041",
+      "type": "file",
+      "level": "file",
+      "name": "海辺.mov",
+      "correct_parent": "child_007",
+      "display_type": "MOV??",
+      "size_kb": 256000,
+      "extension": ".mov"
+    },
+    {
+      "id": "file_042",
+      "type": "file",
+      "level": "file",
+      "name": "ユンちゃん寝起き.mp4",
+      "correct_parent": "child_008",
+      "display_type": "MP4??",
+      "size_kb": 358400,
+      "extension": ".mp4"
+    },
+    {
+      "id": "file_043",
+      "type": "file",
+      "level": "file",
+      "name": "猫じゃらし.mp4",
+      "correct_parent": "child_008",
+      "display_type": "MP4??",
+      "size_kb": 409600,
+      "extension": ".mp4"
+    },
+    {
+      "id": "file_044",
+      "type": "file",
+      "level": "file",
+      "name": "段ボール争奪戦.mp4",
+      "correct_parent": "child_008",
+      "display_type": "MP4??",
+      "size_kb": 409600,
+      "extension": ".mp4"
+    },
+    {
+      "id": "file_045",
+      "type": "file",
+      "level": "file",
+      "name": "ごはん待ち.mp4",
+      "correct_parent": "child_008",
+      "display_type": "MP4??",
+      "size_kb": 409600,
+      "extension": ".mp4"
+    },
+    {
+      "id": "file_046",
+      "type": "file",
+      "level": "file",
+      "name": "窓辺の猫.mp4",
+      "correct_parent": "child_008",
+      "display_type": "MP4??",
+      "size_kb": 409600,
+      "extension": ".mp4"
+    },
+    {
+      "id": "file_047",
+      "type": "file",
+      "level": "file",
+      "name": "大あくび.mov",
+      "correct_parent": "child_008",
+      "display_type": "MOV??",
+      "size_kb": 358400,
+      "extension": ".mov"
+    },
+    {
+      "id": "file_048",
+      "type": "file",
+      "level": "file",
+      "name": "チャーハン練習.mp4",
+      "correct_parent": "child_009",
+      "display_type": "MP4??",
+      "size_kb": 512000,
+      "extension": ".mp4"
+    },
+    {
+      "id": "file_049",
+      "type": "file",
+      "level": "file",
+      "name": "カレー煮込み.mp4",
+      "correct_parent": "child_009",
+      "display_type": "MP4??",
+      "size_kb": 614400,
+      "extension": ".mp4"
+    },
+    {
+      "id": "file_050",
+      "type": "file",
+      "level": "file",
+      "name": "卵焼き失敗.mp4",
+      "correct_parent": "child_009",
+      "display_type": "MP4??",
+      "size_kb": 409600,
+      "extension": ".mp4"
+    },
+    {
+      "id": "file_051",
+      "type": "file",
+      "level": "file",
+      "name": "餃子を包む.mp4",
+      "correct_parent": "child_009",
+      "display_type": "MP4??",
+      "size_kb": 409600,
+      "extension": ".mp4"
+    },
+    {
+      "id": "file_052",
+      "type": "file",
+      "level": "file",
+      "name": "深夜ラーメン.mp4",
+      "correct_parent": "child_009",
+      "display_type": "MP4??",
+      "size_kb": 409600,
+      "extension": ".mp4"
+    },
+    {
+      "id": "file_053",
+      "type": "file",
+      "level": "file",
+      "name": "たこ焼き.mp4",
+      "correct_parent": "child_009",
+      "display_type": "MP4??",
+      "size_kb": 512000,
+      "extension": ".mp4"
+    },
+    {
+      "id": "file_054",
+      "type": "file",
+      "level": "file",
+      "name": "部屋全吸い掃除機取扱説明書.pdf",
+      "correct_parent": "child_010",
+      "display_type": "PDF??",
+      "size_kb": 4000,
+      "extension": ".pdf"
+    },
+    {
+      "id": "file_055",
+      "type": "file",
+      "level": "file",
+      "name": "無線ルーター取扱説明書.pdf",
+      "correct_parent": "child_010",
+      "display_type": "PDF??",
+      "size_kb": 5000,
+      "extension": ".pdf"
+    },
+    {
+      "id": "file_056",
+      "type": "file",
+      "level": "file",
+      "name": "エアコン説明書.pdf",
+      "correct_parent": "child_010",
+      "display_type": "PDF??",
+      "size_kb": 5000,
+      "extension": ".pdf"
+    },
+    {
+      "id": "file_057",
+      "type": "file",
+      "level": "file",
+      "name": "電子レンジ取扱説明書.pdf",
+      "correct_parent": "child_010",
+      "display_type": "PDF??",
+      "size_kb": 4000,
+      "extension": ".pdf"
+    },
+    {
+      "id": "file_058",
+      "type": "file",
+      "level": "file",
+      "name": "洗濯機_簡単ガイド.pdf",
+      "correct_parent": "child_010",
+      "display_type": "PDF??",
+      "size_kb": 5000,
+      "extension": ".pdf"
+    },
+    {
+      "id": "file_059",
+      "type": "file",
+      "level": "file",
+      "name": "モニター説明書.pdf",
+      "correct_parent": "child_010",
+      "display_type": "PDF??",
+      "size_kb": 4000,
+      "extension": ".pdf"
+    },
+    {
+      "id": "file_060",
+      "type": "file",
+      "level": "file",
+      "name": "ゲームパッド説明書.pdf",
+      "correct_parent": "child_010",
+      "display_type": "PDF??",
+      "size_kb": 4000,
+      "extension": ".pdf"
+    },
+    {
+      "id": "file_061",
+      "type": "file",
+      "level": "file",
+      "name": "炊飯器説明書.pdf",
+      "correct_parent": "child_010",
+      "display_type": "PDF??",
+      "size_kb": 5000,
+      "extension": ".pdf"
+    },
+    {
+      "id": "file_062",
+      "type": "file",
+      "level": "file",
+      "name": "掃除ロボ説明書.pdf",
+      "correct_parent": "child_010",
+      "display_type": "PDF??",
+      "size_kb": 4000,
+      "extension": ".pdf"
+    },
+    {
+      "id": "file_063",
+      "type": "file",
+      "level": "file",
+      "name": "キーボード設定ガイド.pdf",
+      "correct_parent": "child_010",
+      "display_type": "PDF??",
+      "size_kb": 4000,
+      "extension": ".pdf"
+    },
+    {
+      "id": "file_064",
+      "type": "file",
+      "level": "file",
+      "name": "加湿器説明書.pdf",
+      "correct_parent": "child_010",
+      "display_type": "PDF??",
+      "size_kb": 4000,
+      "extension": ".pdf"
+    },
+    {
+      "id": "file_065",
+      "type": "file",
+      "level": "file",
+      "name": "電気ケトル説明書.pdf",
+      "correct_parent": "child_010",
+      "display_type": "PDF??",
+      "size_kb": 6000,
+      "extension": ".pdf"
+    },
+    {
+      "id": "file_066",
+      "type": "file",
+      "level": "file",
+      "name": "連絡先.docs",
+      "correct_parent": "child_011",
+      "display_type": "??",
+      "size_kb": 150,
+      "extension": ".docs"
+    },
+    {
+      "id": "file_067",
+      "type": "file",
+      "level": "file",
+      "name": "会議メモ_月曜.docx",
+      "correct_parent": "child_011",
+      "display_type": "Word??",
+      "size_kb": 150,
+      "extension": ".docx"
+    },
+    {
+      "id": "file_068",
+      "type": "file",
+      "level": "file",
+      "name": "TODO_今週.txt",
+      "correct_parent": "child_011",
+      "display_type": "??????",
+      "size_kb": 200,
+      "extension": ".txt"
+    },
+    {
+      "id": "file_069",
+      "type": "file",
+      "level": "file",
+      "name": "引継ぎ事項.docx",
+      "correct_parent": "child_011",
+      "display_type": "Word??",
+      "size_kb": 200,
+      "extension": ".docx"
+    },
+    {
+      "id": "file_070",
+      "type": "file",
+      "level": "file",
+      "name": "作業手順メモ.txt",
+      "correct_parent": "child_011",
+      "display_type": "??????",
+      "size_kb": 200,
+      "extension": ".txt"
+    },
+    {
+      "id": "file_071",
+      "type": "file",
+      "level": "file",
+      "name": "電話メモ_田中さん.txt",
+      "correct_parent": "child_011",
+      "display_type": "??????",
+      "size_kb": 100,
+      "extension": ".txt"
+    },
+    {
+      "id": "file_072",
+      "type": "file",
+      "level": "file",
+      "name": "ハザードマップ.pdf",
+      "correct_parent": "child_012",
+      "display_type": "PDF??",
+      "size_kb": 3000,
+      "extension": ".pdf"
+    },
+    {
+      "id": "file_073",
+      "type": "file",
+      "level": "file",
+      "name": "ごみ収集カレンダー.pdf",
+      "correct_parent": "child_012",
+      "display_type": "PDF??",
+      "size_kb": 5000,
+      "extension": ".pdf"
+    },
+    {
+      "id": "file_074",
+      "type": "file",
+      "level": "file",
+      "name": "防災ガイド.pdf",
+      "correct_parent": "child_012",
+      "display_type": "PDF??",
+      "size_kb": 3000,
+      "extension": ".pdf"
+    },
+    {
+      "id": "file_075",
+      "type": "file",
+      "level": "file",
+      "name": "市民税のお知らせ.pdf",
+      "correct_parent": "child_012",
+      "display_type": "PDF??",
+      "size_kb": 5000,
+      "extension": ".pdf"
+    },
+    {
+      "id": "file_076",
+      "type": "file",
+      "level": "file",
+      "name": "粗大ごみ申込案内.pdf",
+      "correct_parent": "child_012",
+      "display_type": "PDF??",
+      "size_kb": 4000,
+      "extension": ".pdf"
+    },
+    {
+      "id": "file_077",
+      "type": "file",
+      "level": "file",
+      "name": "避難所一覧.pdf",
+      "correct_parent": "child_012",
+      "display_type": "PDF??",
+      "size_kb": 3000,
+      "extension": ".pdf"
+    },
+    {
+      "id": "file_078",
+      "type": "file",
+      "level": "file",
+      "name": "タイトル画面.mp3",
+      "correct_parent": "child_013",
+      "display_type": "MP3?????",
+      "size_kb": 8192,
+      "extension": ".mp3"
+    },
+    {
+      "id": "file_079",
+      "type": "file",
+      "level": "file",
+      "name": "通常戦闘.mp3",
+      "correct_parent": "child_013",
+      "display_type": "MP3?????",
+      "size_kb": 12288,
+      "extension": ".mp3"
+    },
+    {
+      "id": "file_080",
+      "type": "file",
+      "level": "file",
+      "name": "ボス戦.flac",
+      "correct_parent": "child_013",
+      "display_type": "FLAC?????",
+      "size_kb": 12288,
+      "extension": ".flac"
+    },
+    {
+      "id": "file_081",
+      "type": "file",
+      "level": "file",
+      "name": "町のテーマ.mp3",
+      "correct_parent": "child_013",
+      "display_type": "MP3?????",
+      "size_kb": 10240,
+      "extension": ".mp3"
+    },
+    {
+      "id": "file_082",
+      "type": "file",
+      "level": "file",
+      "name": "ダンジョン.mp3",
+      "correct_parent": "child_013",
+      "display_type": "MP3?????",
+      "size_kb": 10240,
+      "extension": ".mp3"
+    },
+    {
+      "id": "file_083",
+      "type": "file",
+      "level": "file",
+      "name": "フィールド昼.flac",
+      "correct_parent": "child_013",
+      "display_type": "FLAC?????",
+      "size_kb": 8192,
+      "extension": ".flac"
+    },
+    {
+      "id": "file_084",
+      "type": "file",
+      "level": "file",
+      "name": "フィールド夜.mp3",
+      "correct_parent": "child_013",
+      "display_type": "MP3?????",
+      "size_kb": 10240,
+      "extension": ".mp3"
+    },
+    {
+      "id": "file_085",
+      "type": "file",
+      "level": "file",
+      "name": "ショップ.mp3",
+      "correct_parent": "child_013",
+      "display_type": "MP3?????",
+      "size_kb": 10240,
+      "extension": ".mp3"
+    },
+    {
+      "id": "file_086",
+      "type": "file",
+      "level": "file",
+      "name": "ゲームオーバー.flac",
+      "correct_parent": "child_013",
+      "display_type": "FLAC?????",
+      "size_kb": 10240,
+      "extension": ".flac"
+    },
+    {
+      "id": "file_087",
+      "type": "file",
+      "level": "file",
+      "name": "勝利ジングル.mp3",
+      "correct_parent": "child_013",
+      "display_type": "MP3?????",
+      "size_kb": 10240,
+      "extension": ".mp3"
+    },
+    {
+      "id": "file_088",
+      "type": "file",
+      "level": "file",
+      "name": "ラスボス戦.mp3",
+      "correct_parent": "child_013",
+      "display_type": "MP3?????",
+      "size_kb": 12288,
+      "extension": ".mp3"
+    },
+    {
+      "id": "file_089",
+      "type": "file",
+      "level": "file",
+      "name": "エンディング.flac",
+      "correct_parent": "child_013",
+      "display_type": "FLAC?????",
+      "size_kb": 12288,
+      "extension": ".flac"
+    },
+    {
+      "id": "file_090",
+      "type": "file",
+      "level": "file",
+      "name": "森の雨.mp3",
+      "correct_parent": "child_014",
+      "display_type": "MP3?????",
+      "size_kb": 20480,
+      "extension": ".mp3"
+    },
+    {
+      "id": "file_091",
+      "type": "file",
+      "level": "file",
+      "name": "波の音.wav",
+      "correct_parent": "child_014",
+      "display_type": "WAV?????",
+      "size_kb": 25600,
+      "extension": ".wav"
+    },
+    {
+      "id": "file_092",
+      "type": "file",
+      "level": "file",
+      "name": "夜の焚き火.mp3",
+      "correct_parent": "child_014",
+      "display_type": "MP3?????",
+      "size_kb": 25600,
+      "extension": ".mp3"
+    },
+    {
+      "id": "file_093",
+      "type": "file",
+      "level": "file",
+      "name": "静かなピアノ.flac",
+      "correct_parent": "child_014",
+      "display_type": "FLAC?????",
+      "size_kb": 25600,
+      "extension": ".flac"
+    },
+    {
+      "id": "file_094",
+      "type": "file",
+      "level": "file",
+      "name": "小川のせせらぎ.mp3",
+      "correct_parent": "child_014",
+      "display_type": "MP3?????",
+      "size_kb": 30720,
+      "extension": ".mp3"
+    },
+    {
+      "id": "file_095",
+      "type": "file",
+      "level": "file",
+      "name": "朝の鳥.wav",
+      "correct_parent": "child_014",
+      "display_type": "WAV?????",
+      "size_kb": 30720,
+      "extension": ".wav"
+    },
+    {
+      "id": "file_096",
+      "type": "file",
+      "level": "file",
+      "name": "文化祭ライブ_2025.m4a",
+      "correct_parent": "child_015",
+      "display_type": "M4A?????",
+      "size_kb": 40960,
+      "extension": ".m4a"
+    },
+    {
+      "id": "file_097",
+      "type": "file",
+      "level": "file",
+      "name": "駅前ストリートライブ.m4a",
+      "correct_parent": "child_015",
+      "display_type": "M4A?????",
+      "size_kb": 40960,
+      "extension": ".m4a"
+    },
+    {
+      "id": "file_098",
+      "type": "file",
+      "level": "file",
+      "name": "友達の弾き語り.m4a",
+      "correct_parent": "child_015",
+      "display_type": "M4A?????",
+      "size_kb": 40960,
+      "extension": ".m4a"
+    },
+    {
+      "id": "file_099",
+      "type": "file",
+      "level": "file",
+      "name": "カラオケ録音_01.m4a",
+      "correct_parent": "child_015",
+      "display_type": "M4A?????",
+      "size_kb": 61440,
+      "extension": ".m4a"
+    },
+    {
+      "id": "file_100",
+      "type": "file",
+      "level": "file",
+      "name": "ピアノ発表会.m4a",
+      "correct_parent": "child_015",
+      "display_type": "M4A?????",
+      "size_kb": 51200,
+      "extension": ".m4a"
+    },
+    {
+      "id": "file_101",
+      "type": "file",
+      "level": "file",
+      "name": "セッション録音_2026.m4a",
+      "correct_parent": "child_015",
+      "display_type": "M4A?????",
+      "size_kb": 51200,
+      "extension": ".m4a"
+    },
+    {
+      "id": "file_102",
+      "type": "file",
+      "level": "file",
+      "name": "demo_01.wav",
+      "correct_parent": "child_016",
+      "display_type": "WAV?????",
+      "size_kb": 56320,
+      "extension": ".wav"
+    },
+    {
+      "id": "file_103",
+      "type": "file",
+      "level": "file",
+      "name": "新曲_仮タイトル.wav",
+      "correct_parent": "child_016",
+      "display_type": "WAV?????",
+      "size_kb": 46080,
+      "extension": ".wav"
+    },
+    {
+      "id": "file_104",
+      "type": "file",
+      "level": "file",
+      "name": "コード進行テスト.wav",
+      "correct_parent": "child_016",
+      "display_type": "WAV?????",
+      "size_kb": 46080,
+      "extension": ".wav"
+    },
+    {
+      "id": "file_105",
+      "type": "file",
+      "level": "file",
+      "name": "曲案_夜.wav",
+      "correct_parent": "child_016",
+      "display_type": "WAV?????",
+      "size_kb": 56320,
+      "extension": ".wav"
+    },
+    {
+      "id": "file_106",
+      "type": "file",
+      "level": "file",
+      "name": "没曲_03.wav",
+      "correct_parent": "child_016",
+      "display_type": "WAV?????",
+      "size_kb": 46080,
+      "extension": ".wav"
+    },
+    {
+      "id": "file_107",
+      "type": "file",
+      "level": "file",
+      "name": "完成版_mix2.wav",
+      "correct_parent": "child_016",
+      "display_type": "WAV?????",
+      "size_kb": 46080,
+      "extension": ".wav"
+    },
+    {
+      "id": "file_108",
+      "type": "file",
+      "level": "file",
+      "name": "激熱！麻雀キング.exe",
+      "correct_parent": "child_017",
+      "display_type": "????????",
+      "size_kb": 307200,
+      "extension": ".exe"
+    },
+    {
+      "id": "file_109",
+      "type": "file",
+      "level": "file",
+      "name": "拳銃能力で江湖無双.exe",
+      "correct_parent": "child_017",
+      "display_type": "????????",
+      "size_kb": 358400,
+      "extension": ".exe"
+    },
+    {
+      "id": "file_110",
+      "type": "file",
+      "level": "file",
+      "name": "ダンジョン弁当.exe",
+      "correct_parent": "child_017",
+      "display_type": "????????",
+      "size_kb": 307200,
+      "extension": ".exe"
+    },
+    {
+      "id": "file_111",
+      "type": "file",
+      "level": "file",
+      "name": "宇宙漁師DX.exe",
+      "correct_parent": "child_017",
+      "display_type": "????????",
+      "size_kb": 358400,
+      "extension": ".exe"
+    },
+    {
+      "id": "file_112",
+      "type": "file",
+      "level": "file",
+      "name": "爆走！軽トラック.exe",
+      "correct_parent": "child_017",
+      "display_type": "????????",
+      "size_kb": 256000,
+      "extension": ".exe"
+    },
+    {
+      "id": "file_113",
+      "type": "file",
+      "level": "file",
+      "name": "たぬき城防衛戦.exe",
+      "correct_parent": "child_017",
+      "display_type": "????????",
+      "size_kb": 358400,
+      "extension": ".exe"
+    },
+    {
+      "id": "file_114",
+      "type": "file",
+      "level": "file",
+      "name": "迷宮喫茶.exe",
+      "correct_parent": "child_017",
+      "display_type": "????????",
+      "size_kb": 307200,
+      "extension": ".exe"
+    },
+    {
+      "id": "file_115",
+      "type": "file",
+      "level": "file",
+      "name": "スーパー将棋2004.exe",
+      "correct_parent": "child_017",
+      "display_type": "????????",
+      "size_kb": 307200,
+      "extension": ".exe"
+    },
+    {
+      "id": "file_116",
+      "type": "file",
+      "level": "file",
+      "name": "ドラゴン牧場.exe",
+      "correct_parent": "child_017",
+      "display_type": "????????",
+      "size_kb": 256000,
+      "extension": ".exe"
+    },
+    {
+      "id": "file_117",
+      "type": "file",
+      "level": "file",
+      "name": "深夜コンビニ経営.exe",
+      "correct_parent": "child_017",
+      "display_type": "????????",
+      "size_kb": 307200,
+      "extension": ".exe"
+    },
+    {
+      "id": "file_118",
+      "type": "file",
+      "level": "file",
+      "name": "勇者は有給中.exe",
+      "correct_parent": "child_017",
+      "display_type": "????????",
+      "size_kb": 358400,
+      "extension": ".exe"
+    },
+    {
+      "id": "file_119",
+      "type": "file",
+      "level": "file",
+      "name": "地下帝国ビルダー.exe",
+      "correct_parent": "child_017",
+      "display_type": "????????",
+      "size_kb": 307200,
+      "extension": ".exe"
+    },
+    {
+      "id": "file_120",
+      "type": "file",
+      "level": "file",
+      "name": "お絵かきの達人.exe",
+      "correct_parent": "child_018",
+      "display_type": "????????",
+      "size_kb": 102400,
+      "extension": ".exe"
+    },
+    {
+      "id": "file_121",
+      "type": "file",
+      "level": "file",
+      "name": "爆速リネーム.exe",
+      "correct_parent": "child_018",
+      "display_type": "????????",
+      "size_kb": 81920,
+      "extension": ".exe"
+    },
+    {
+      "id": "file_122",
+      "type": "file",
+      "level": "file",
+      "name": "画像ちっちゃくする君.exe",
+      "correct_parent": "child_018",
+      "display_type": "????????",
+      "size_kb": 81920,
+      "extension": ".exe"
+    },
+    {
+      "id": "file_123",
+      "type": "file",
+      "level": "file",
+      "name": "メモ帳プラス.exe",
+      "correct_parent": "child_018",
+      "display_type": "????????",
+      "size_kb": 81920,
+      "extension": ".exe"
+    },
+    {
+      "id": "file_124",
+      "type": "file",
+      "level": "file",
+      "name": "なんでも解凍.exe",
+      "correct_parent": "child_018",
+      "display_type": "????????",
+      "size_kb": 81920,
+      "extension": ".exe"
+    },
+    {
+      "id": "file_125",
+      "type": "file",
+      "level": "file",
+      "name": "音量まとめて調整.exe",
+      "correct_parent": "child_018",
+      "display_type": "????????",
+      "size_kb": 81920,
+      "extension": ".exe"
+    },
+    {
+      "id": "file_126",
+      "type": "file",
+      "level": "file",
+      "name": "PDFまとめる君.exe",
+      "correct_parent": "child_018",
+      "display_type": "????????",
+      "size_kb": 102400,
+      "extension": ".exe"
+    },
+    {
+      "id": "file_127",
+      "type": "file",
+      "level": "file",
+      "name": "スクショ連番.exe",
+      "correct_parent": "child_018",
+      "display_type": "????????",
+      "size_kb": 122880,
+      "extension": ".exe"
+    },
+    {
+      "id": "file_128",
+      "type": "file",
+      "level": "file",
+      "name": "時計合わせ.exe",
+      "correct_parent": "child_018",
+      "display_type": "????????",
+      "size_kb": 102400,
+      "extension": ".exe"
+    },
+    {
+      "id": "file_129",
+      "type": "file",
+      "level": "file",
+      "name": "フォルダ比較.exe",
+      "correct_parent": "child_018",
+      "display_type": "????????",
+      "size_kb": 122880,
+      "extension": ".exe"
+    },
+    {
+      "id": "file_130",
+      "type": "file",
+      "level": "file",
+      "name": "文字コード変換.exe",
+      "correct_parent": "child_018",
+      "display_type": "????????",
+      "size_kb": 102400,
+      "extension": ".exe"
+    },
+    {
+      "id": "file_131",
+      "type": "file",
+      "level": "file",
+      "name": "バックアップ簡単.exe",
+      "correct_parent": "child_018",
+      "display_type": "????????",
+      "size_kb": 102400,
+      "extension": ".exe"
+    },
+    {
+      "id": "file_132",
+      "type": "file",
+      "level": "file",
+      "name": "銀河鉄道の夜.epub",
+      "correct_parent": "child_019",
+      "display_type": "EPUB??",
+      "size_kb": 1500,
+      "extension": ".epub"
+    },
+    {
+      "id": "file_133",
+      "type": "file",
+      "level": "file",
+      "name": "吾輩は猫である.epub",
+      "correct_parent": "child_019",
+      "display_type": "EPUB??",
+      "size_kb": 1500,
+      "extension": ".epub"
+    },
+    {
+      "id": "file_134",
+      "type": "file",
+      "level": "file",
+      "name": "注文の多い料理店.epub",
+      "correct_parent": "child_019",
+      "display_type": "EPUB??",
+      "size_kb": 1500,
+      "extension": ".epub"
+    },
+    {
+      "id": "file_135",
+      "type": "file",
+      "level": "file",
+      "name": "坊っちゃん.epub",
+      "correct_parent": "child_019",
+      "display_type": "EPUB??",
+      "size_kb": 1500,
+      "extension": ".epub"
+    },
+    {
+      "id": "file_136",
+      "type": "file",
+      "level": "file",
+      "name": "走れメロス.epub",
+      "correct_parent": "child_019",
+      "display_type": "EPUB??",
+      "size_kb": 1500,
+      "extension": ".epub"
+    },
+    {
+      "id": "file_137",
+      "type": "file",
+      "level": "file",
+      "name": "羅生門.epub",
+      "correct_parent": "child_019",
+      "display_type": "EPUB??",
+      "size_kb": 1500,
+      "extension": ".epub"
+    },
+    {
+      "id": "file_138",
+      "type": "file",
+      "level": "file",
+      "name": "山月記.epub",
+      "correct_parent": "child_019",
+      "display_type": "EPUB??",
+      "size_kb": 2000,
+      "extension": ".epub"
+    },
+    {
+      "id": "file_139",
+      "type": "file",
+      "level": "file",
+      "name": "檸檬.epub",
+      "correct_parent": "child_019",
+      "display_type": "EPUB??",
+      "size_kb": 1000,
+      "extension": ".epub"
+    },
+    {
+      "id": "file_140",
+      "type": "file",
+      "level": "file",
+      "name": "高瀬舟.epub",
+      "correct_parent": "child_019",
+      "display_type": "EPUB??",
+      "size_kb": 1000,
+      "extension": ".epub"
+    },
+    {
+      "id": "file_141",
+      "type": "file",
+      "level": "file",
+      "name": "蜘蛛の糸.epub",
+      "correct_parent": "child_019",
+      "display_type": "EPUB??",
+      "size_kb": 1000,
+      "extension": ".epub"
+    },
+    {
+      "id": "file_142",
+      "type": "file",
+      "level": "file",
+      "name": "方丈記.epub",
+      "correct_parent": "child_019",
+      "display_type": "EPUB??",
+      "size_kb": 1000,
+      "extension": ".epub"
+    },
+    {
+      "id": "file_143",
+      "type": "file",
+      "level": "file",
+      "name": "徒然草.epub",
+      "correct_parent": "child_019",
+      "display_type": "EPUB??",
+      "size_kb": 2000,
+      "extension": ".epub"
+    }
+  ]
+}
